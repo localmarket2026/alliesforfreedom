@@ -1,0 +1,41 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/OPA.htm", "destination": "/opa.htm", "permanent": true },
+    { "source": "/opa.html", "destination": "/opa.htm", "permanent": true },
+    { "source": "/niagara_movement_photos.html", "destination": "/Niagara_Movement_photos.html", "permanent": true },
+    { "source": "/Niagara_Movement_photos.htm", "destination": "/Niagara_Movement_photos.html", "permanent": true },
+    { "source": "/africansurvival_page.html", "destination": "/AfricanSurvival_Page.html", "permanent": true },
+    { "source": "/AfricanSurvival_Page.htm", "destination": "/AfricanSurvival_Page.html", "permanent": true },
+    { "source": "/mary_anne_day_brown_john_brown_widow.html", "destination": "/Mary_Anne_Day_Brown_John_Brown_widow.html", "permanent": true },
+    { "source": "/Hayward_Shepherd.html", "destination": "/hayward-shepherd.html", "permanent": true },
+    { "source": "/Hayward_Shepherd.htm", "destination": "/hayward-shepherd.html", "permanent": true },
+    { "source": "/hayward_shepherd.html", "destination": "/hayward-shepherd.html", "permanent": true },
+    { "source": "/haywardshepherd.htm", "destination": "/hayward-shepherd.html", "permanent": true },
+    { "source": "/Heyward_Shepherd.html", "destination": "/hayward-shepherd.html", "permanent": true },
+    { "source": "/Dear_husband.html", "destination": "/harriet-newby-dear-husband.html", "permanent": true },
+    { "source": "/Dear_husband.htm", "destination": "/harriet-newby-dear-husband.html", "permanent": true },
+    { "source": "/dear_husband.html", "destination": "/harriet-newby-dear-husband.html", "permanent": true },
+    { "source": "/Harriet_Newby.html", "destination": "/harriet-newby-dear-husband.html", "permanent": true },
+    { "source": "/Harriet_Newby.htm", "destination": "/harriet-newby-dear-husband.html", "permanent": true },
+    { "source": "/harriet_newby.html", "destination": "/harriet-newby-dear-husband.html", "permanent": true },
+    { "source": "/newby.htm", "destination": "/harriet-newby-dear-husband.html", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}

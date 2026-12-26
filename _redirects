@@ -1,32 +1,37 @@
 # Allies for Freedom — Static Host Redirect Rules (Netlify / Cloudflare Pages)
-# Preserves legacy 1999-2023 inbound links from nps.gov, unc.edu, wikipedia.org,
-# newyorkalmanack.com, and newyorkhistoryblog.com without 404s.
-#
-# NOTE: Verify the exact legacy paths for the Hayward Shepherd (11 RDs) and
-# Harriet Newby "Dear husband" (72 RDs) pages from your Google Sheet and add
-# or update any exact filename matches below before deploying.
+# Mirrors vercel.json 301 permanent redirects for high-DR legacy PDF & HTML backlinks.
 
-# Case-insensitive & extension variants for exact preserved files
-/OPA.htm                                      /opa.htm                                      301
-/opa.html                                     /opa.htm                                      301
-/niagara_movement_photos.html                 /Niagara_Movement_photos.html                 301
-/Niagara_Movement_photos.htm                  /Niagara_Movement_photos.html                 301
-/africansurvival_page.html                    /AfricanSurvival_Page.html                    301
-/AfricanSurvival_Page.htm                     /AfricanSurvival_Page.html                    301
-/mary_anne_day_brown_john_brown_widow.html    /Mary_Anne_Day_Brown_John_Brown_widow.html    301
+# High-DR Legacy PDF URLs -> Full Archival HTML Pages (301 Permanent)
+/files/DearHusbandProgramInside.pdf             /harriet-newby-dear-husband.html              301
+/files/dearhusbandprograminside.pdf             /harriet-newby-dear-husband.html              301
+/files/Searching_for_Hayward_Shepherd_03-25.pdf /hayward-shepherd.html                        301
+/files/searching_for_hayward_shepherd_03-25.pdf /hayward-shepherd.html                        301
+/Convention.pdf                                 /chatham-convention-1858.html                 301
+/convention.pdf                                 /chatham-convention-1858.html                 301
+/files/Conventiononlinerev2008.pdf              /chatham-convention-1858.html                 301
+/files/conventiononlinerev2008.pdf              /chatham-convention-1858.html                 301
 
-# Common legacy slug variants for Hayward Shepherd (update with exact Sheet URL if different)
-/Hayward_Shepherd.html                        /hayward-shepherd.html                        301
-/Hayward_Shepherd.htm                         /hayward-shepherd.html                        301
-/hayward_shepherd.html                        /hayward-shepherd.html                        301
-/haywardshepherd.htm                          /hayward-shepherd.html                        301
-/Heyward_Shepherd.html                        /hayward-shepherd.html                        301
+# Case-insensitive & extension variants for exact preserved HTML files
+/booksbyalliesforfreedom.html                   /BooksbyAlliesforFreedom.html                 301
+/BooksbyAlliesforFreedom.htm                    /BooksbyAlliesforFreedom.html                 301
+/OPA.htm                                        /opa.htm                                      301
+/opa.html                                       /opa.htm                                      301
+/niagara_movement_photos.html                   /Niagara_Movement_photos.html                 301
+/Niagara_Movement_photos.htm                    /Niagara_Movement_photos.html                 301
+/africansurvival_page.html                      /AfricanSurvival_Page.html                    301
+/AfricanSurvival_Page.htm                       /AfricanSurvival_Page.html                    301
+/mary_anne_day_brown_john_brown_widow.html      /Mary_Anne_Day_Brown_John_Brown_widow.html    301
 
-# Common legacy slug variants for Harriet Newby "Dear husband" (update with exact Sheet URL if different)
-/Dear_husband.html                            /harriet-newby-dear-husband.html              301
-/Dear_husband.htm                             /harriet-newby-dear-husband.html              301
-/dear_husband.html                            /harriet-newby-dear-husband.html              301
-/Harriet_Newby.html                           /harriet-newby-dear-husband.html              301
-/Harriet_Newby.htm                            /harriet-newby-dear-husband.html              301
-/harriet_newby.html                           /harriet-newby-dear-husband.html              301
-/newby.htm                                    /harriet-newby-dear-husband.html              301
+# Additional legacy slug variants
+/Hayward_Shepherd.html                          /hayward-shepherd.html                        301
+/Hayward_Shepherd.htm                           /hayward-shepherd.html                        301
+/hayward_shepherd.html                          /hayward-shepherd.html                        301
+/haywardshepherd.htm                            /hayward-shepherd.html                        301
+/Heyward_Shepherd.html                          /hayward-shepherd.html                        301
+/Dear_husband.html                              /harriet-newby-dear-husband.html              301
+/Dear_husband.htm                               /harriet-newby-dear-husband.html              301
+/dear_husband.html                              /harriet-newby-dear-husband.html              301
+/Harriet_Newby.html                             /harriet-newby-dear-husband.html              301
+/Harriet_Newby.htm                              /harriet-newby-dear-husband.html              301
+/harriet_newby.html                             /harriet-newby-dear-husband.html              301
+/newby.htm                                      /harriet-newby-dear-husband.html              301
